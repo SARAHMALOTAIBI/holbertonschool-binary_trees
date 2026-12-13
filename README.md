@@ -13,3 +13,4 @@ This project covers binary trees in C, focusing on node creation, insertion, tra
 * `6-binary_tree_preorder.c`: Goes through a binary tree using pre-order traversal.
 * `7-binary_tree_inorder.c`: Goes through a binary tree using in-order traversal.
 * `8-binary_tree_postorder.c`: Goes through a binary tree using post-order traversal.
+* `9-binary_tree_height.c`: Measures the height of a binary tree.
