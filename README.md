@@ -5,3 +5,4 @@ This project covers binary trees in C, focusing on node creation, insertion, tra
 ## Tasks (0 - 9)
 
 * `0-binary_tree_node.c`: Creates a binary tree node.
+* `1-binary_tree_insert_left.c`: Inserts a node as the left-child of another node.
