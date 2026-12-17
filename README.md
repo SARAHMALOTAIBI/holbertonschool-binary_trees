@@ -2,7 +2,7 @@
 
 This project covers binary trees in C, focusing on node creation, insertion, traversal, deletion, and tree properties following Holberton School coding standards.
 
-## Tasks (0 - 13)
+## Tasks (0 - 14)
 
 * `0-binary_tree_node.c`: Creates a binary tree node.
 * `1-binary_tree_insert_left.c`: Inserts a node as the left-child of another node.
@@ -18,3 +18,4 @@ This project covers binary trees in C, focusing on node creation, insertion, tra
 * `11-binary_tree_size.c`: Measures the size of a binary tree.
 * `12-binary_tree_leaves.c`: Counts the leaves in a binary tree.
 * `13-binary_tree_nodes.c`: Counts the nodes with at least 1 child in a binary tree.
+* `14-binary_tree_balance.c`: Measures the balance factor of a binary tree.
