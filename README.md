@@ -2,7 +2,7 @@
 
 This project covers binary trees in C, focusing on node creation, insertion, traversal, deletion, and tree properties following Holberton School coding standards.
 
-## Tasks (0 - 9)
+## Tasks (0 - 10)
 
 * `0-binary_tree_node.c`: Creates a binary tree node.
 * `1-binary_tree_insert_left.c`: Inserts a node as the left-child of another node.
@@ -14,3 +14,4 @@ This project covers binary trees in C, focusing on node creation, insertion, tra
 * `7-binary_tree_inorder.c`: Goes through a binary tree using in-order traversal.
 * `8-binary_tree_postorder.c`: Goes through a binary tree using post-order traversal.
 * `9-binary_tree_height.c`: Measures the height of a binary tree.
+* `10-binary_tree_depth.c`: Measures the depth of a node in a binary tree.
