@@ -2,7 +2,7 @@
 
 This project covers binary trees in C, focusing on node creation, insertion, traversal, deletion, and tree properties following Holberton School coding standards.
 
-## Tasks (0 - 17)
+## Tasks (0 - 18)
 
 * `0-binary_tree_node.c`: Creates a binary tree node.
 * `1-binary_tree_insert_left.c`: Inserts a node as the left-child of another node.
@@ -22,3 +22,4 @@ This project covers binary trees in C, focusing on node creation, insertion, tra
 * `15-binary_tree_is_full.c`: Checks if a binary tree is full.
 * `16-binary_tree_is_perfect.c`: Checks if a binary tree is perfect.
 * `17-binary_tree_sibling.c`: Finds the sibling of a node.
+* `18-binary_tree_uncle.c`: Finds the uncle of a node.
